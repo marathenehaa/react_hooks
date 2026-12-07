@@ -1,6 +1,7 @@
 import BooleanExample from "./components/BooleanExample"
 import NumberExample from "./components/NumberExample"
 import StringExample from "./components/StringExample"
+import ThemeSelection from "./components/ThemeSelection"
 
 function App() {
 //what is use state in react?
@@ -20,6 +21,8 @@ function App() {
       <StringExample/> */}
 
       <BooleanExample/>
+
+      <ThemeSelection/>
 
     </>
   )

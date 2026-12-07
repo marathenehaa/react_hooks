@@ -1,7 +1,15 @@
+import AddListArray from "./components/AddListArray"
 import BooleanExample from "./components/BooleanExample"
+import DeleteListArray from "./components/DeleteListArray"
+import DisplayListArray from "./components/DisplayListArray"
+import EmployeeDetailsObject from "./components/EmployeeDetailsObject"
+import InputState from "./components/InputState"
 import NumberExample from "./components/NumberExample"
+import SearchInput from "./components/SearchInput"
 import StringExample from "./components/StringExample"
+import StudentDeatilsObject from "./components/StudentDeatilsObject"
 import ThemeSelection from "./components/ThemeSelection"
+import UpdateStudentObject from "./components/UpdateStudentObject"
 
 function App() {
 //what is use state in react?
@@ -20,9 +28,32 @@ function App() {
       {/* <h1>String Example</h1>
       <StringExample/> */}
 
-      <BooleanExample/>
+      {/* <BooleanExample/>
 
-      <ThemeSelection/>
+      <ThemeSelection/> */}
+
+      {/* <DisplayListArray/>
+      <hr />
+
+      <AddListArray/>
+      <hr />
+
+      <DeleteListArray/>
+      <hr /> */}
+
+      {/* <StudentDeatilsObject/>
+      <hr />
+
+      <UpdateStudentObject/>
+      <hr />
+
+      <EmployeeDetailsObject/>
+      <hr /> */}
+
+      <InputState/>
+      <hr />
+      
+      <SearchInput/>
 
     </>
   )

@@ -11,6 +11,12 @@ import StudentDeatilsObject from "./components/StudentDeatilsObject"
 import ThemeSelection from "./components/ThemeSelection"
 import UpdateStudentObject from "./components/UpdateStudentObject"
 import PracticeQuestions from "./components/PracticeQuestions"
+import UseEffectExample from "./components/UseEffectExample"
+import UseEffectEmptyDarray from "./components/UseEffectEmptyDarray"
+import UseEffectWithDarray from "./components/UseEffectWithDarray"
+import UseEffectDigitalClock from "./components/UseEffectDigitalClock"
+import UseEffectApiFetch from "./components/UseEffectApiFetch"
+import UseEffectLoadingComments from "./components/UseEffectLoadingComments"
 
 function App() {
 //what is use state in react?
@@ -56,7 +62,19 @@ function App() {
       
       <SearchInput/> */}
 
-      <PracticeQuestions/>
+      {/* <PracticeQuestions/> */}
+
+      {/* <UseEffectExample/>
+
+      <UseEffectEmptyDarray/>
+
+      <UseEffectWithDarray/>
+
+      <UseEffectDigitalClock/> */}
+
+      {/* <UseEffectApiFetch/> */}
+
+      <UseEffectLoadingComments/>
 
     </>
   )

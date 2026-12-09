@@ -10,6 +10,7 @@ import StringExample from "./components/StringExample"
 import StudentDeatilsObject from "./components/StudentDeatilsObject"
 import ThemeSelection from "./components/ThemeSelection"
 import UpdateStudentObject from "./components/UpdateStudentObject"
+import PracticeQuestions from "./components/PracticeQuestions"
 
 function App() {
 //what is use state in react?
@@ -50,10 +51,12 @@ function App() {
       <EmployeeDetailsObject/>
       <hr /> */}
 
-      <InputState/>
+      {/* <InputState/>
       <hr />
       
-      <SearchInput/>
+      <SearchInput/> */}
+
+      <PracticeQuestions/>
 
     </>
   )

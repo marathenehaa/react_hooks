@@ -17,6 +17,7 @@ import UseEffectWithDarray from "./components/UseEffectWithDarray"
 import UseEffectDigitalClock from "./components/UseEffectDigitalClock"
 import UseEffectApiFetch from "./components/UseEffectApiFetch"
 import UseEffectLoadingComments from "./components/UseEffectLoadingComments"
+import ControlledComponentuseState from "./components/ControlledComponentuseState"
 
 function App() {
 //what is use state in react?
@@ -74,7 +75,9 @@ function App() {
 
       {/* <UseEffectApiFetch/> */}
 
-      <UseEffectLoadingComments/>
+      {/* <UseEffectLoadingComments/> */}
+
+      <ControlledComponentuseState/>
 
     </>
   )
